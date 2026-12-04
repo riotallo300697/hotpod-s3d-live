@@ -1,0 +1,10 @@
+{
+  "name": "hotpod-s3d-live",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Turns a line of text into a URL slug, with no dependency.",
+  "type": "module",
+  "bin": { "slug": "slug.mjs" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
