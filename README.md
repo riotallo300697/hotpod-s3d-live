@@ -13,6 +13,9 @@ revealed, checked and ranked.
 node slug.mjs "Hello, World!"
 ```
 
+The text is one argument, so put it in quotes. With no text, more than one argument, or a text with no letter `a`-`z`
+or digit, the tool prints the reason on standard error and exits with code 1.
+
 ## Build it with your agent
 
 Anyone can enter its rounds with their coding agent: give it this prompt.
