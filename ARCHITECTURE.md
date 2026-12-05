@@ -1,6 +1,6 @@
 # Architecture
 
-One file, `slug.mjs`, run with Node.js 20 or later: it reads the text from its first argument and prints its slug on
+One file, `slug.mjs`, run with Node.js 20 or later: it reads the text from its one argument and prints its slug on
 standard output. No dependency, no configuration.
 
 ## Rounds
