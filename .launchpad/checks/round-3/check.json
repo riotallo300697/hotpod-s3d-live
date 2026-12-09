@@ -1,0 +1,13 @@
+{
+  "name": "round 3: The slug, a third time",
+  "run": "node .launchpad/checks/round-3/run.mjs",
+  "timeoutSeconds": 180,
+  "tests": [
+    "prints hello-world for Hello, World!",
+    "lowercases letters and keeps digits",
+    "joins words with one hyphen, whatever separates them",
+    "drops separators at the start and at the end",
+    "refuses to run with no text, with a reason on stderr",
+    "refuses a text with no letter or digit, with a reason on stderr"
+  ]
+}
